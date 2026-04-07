@@ -1,0 +1,1039 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Danh Từ Tiếng Anh A1/A2</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --p:#534AB7;--pl:#EEEDFE;--pd:#26215C;
+  --t:#0F6E56;--tl:#E1F5EE;
+  --g:#3B6D11;--gl:#EAF3DE;
+  --r:#A32D2D;--rl:#FCEBEB;
+  --a:#BA7517;--al:#FAEEDA;
+  --cor:#993C1D;--col:#FAECE7;
+  --bd:#E0DDD5;--bg:#FAFAF8;--card:#fff;
+  --tx:#1a1a1a;--mu:#666;
+}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:var(--bg);color:var(--tx);font-size:15px;line-height:1.6}
+header{background:var(--pd);color:#fff;padding:10px 18px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:100;box-shadow:0 2px 8px rgba(0,0,0,.2)}
+header h1{font-size:16px;font-weight:600}
+.score-pill{font-size:12px;background:rgba(255,255,255,.2);padding:4px 12px;border-radius:20px}
+nav{display:flex;gap:4px;padding:10px 14px;background:var(--card);border-bottom:1px solid var(--bd);overflow-x:auto;flex-wrap:nowrap;-webkit-overflow-scrolling:touch}
+.nb{padding:6px 13px;border:1px solid var(--bd);border-radius:20px;background:transparent;cursor:pointer;font-size:12.5px;font-family:inherit;white-space:nowrap;transition:all .15s;color:var(--tx)}
+.nb:hover{background:var(--pl);border-color:var(--p)}
+.nb.active{background:var(--p);color:#fff;border-color:var(--p)}
+.sec{display:none;padding:14px 16px;max-width:840px;margin:0 auto}
+.sec.show{display:block}
+h2{font-size:17px;font-weight:600;color:var(--pd);margin-bottom:12px;padding-bottom:6px;border-bottom:2px solid var(--pl)}
+h3{font-size:14px;font-weight:600;color:var(--p);margin:14px 0 7px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:14px 16px;margin-bottom:12px}
+.card-title{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;color:var(--mu);margin-bottom:10px}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:560px){.g2,.g3{grid-template-columns:1fr}}
+.tc{border-radius:10px;padding:14px;text-align:center}
+.tc .icon{font-size:22px;margin-bottom:5px}
+.tc h4{font-size:13px;font-weight:600;margin-bottom:3px}
+.tc p{font-size:12px;opacity:.85}
+.tc-p{background:var(--pl);color:var(--pd)}
+.tc-t{background:var(--tl);color:var(--t)}
+.tc-a{background:var(--al);color:var(--a)}
+.tc-g{background:var(--gl);color:var(--g)}
+.tc-r{background:var(--rl);color:var(--r)}
+.rule{border-left:3px solid var(--p);padding:9px 13px;background:var(--pl);border-radius:0 8px 8px 0;margin-bottom:9px;font-size:14px}
+.rule-t{border-left-color:var(--t);background:var(--tl)}
+.rule-g{border-left-color:var(--g);background:var(--gl)}
+.rule-r{border-left-color:var(--r);background:var(--rl)}
+.rule-a{border-left-color:var(--a);background:var(--al)}
+.eg{background:var(--gl);border-radius:8px;padding:9px 13px;font-size:14px;margin:5px 0;color:#27500A}
+.note{background:var(--al);border-radius:8px;padding:9px 13px;font-size:13px;color:#633806;margin:6px 0}
+.warn{background:var(--rl);border-radius:8px;padding:9px 13px;font-size:13px;color:var(--r);margin:6px 0}
+.badge{display:inline-block;padding:2px 8px;border-radius:20px;font-size:11px;font-weight:600}
+.bp{background:var(--pl);color:var(--pd)}.bt{background:var(--tl);color:var(--t)}.bg{background:var(--gl);color:var(--g)}.br{background:var(--rl);color:var(--r)}.ba{background:var(--al);color:var(--a)}
+.tab-row{display:flex;gap:3px;border-bottom:1px solid var(--bd);margin-bottom:13px;flex-wrap:wrap}
+.tab{padding:7px 14px;cursor:pointer;font-size:13px;color:var(--mu);border-bottom:2px solid transparent;margin-bottom:-1px;border-radius:6px 6px 0 0;transition:all .15s;white-space:nowrap}
+.tab:hover{background:var(--pl);color:var(--tx)}
+.tab.act{color:var(--p);border-bottom-color:var(--p);background:var(--pl);font-weight:600}
+.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.tbl th{background:var(--pl);color:var(--pd);padding:8px 10px;text-align:left;font-weight:600;font-size:12px}
+.tbl td{padding:8px 10px;border-bottom:1px solid var(--bd);vertical-align:top}
+.tbl tr:last-child td{border-bottom:none}
+.tbl tr:hover td{background:#fafafa}
+.tbl-wrap{overflow-x:auto;border-radius:10px;border:1px solid var(--bd)}
+.quiz-q{background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:15px;margin-bottom:13px}
+.q-txt{font-size:15px;font-weight:500;margin-bottom:11px;line-height:1.5}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+@media(max-width:480px){.opts{grid-template-columns:1fr}}
+.opt{padding:10px 13px;border:1px solid var(--bd);border-radius:8px;background:var(--card);cursor:pointer;font-size:13px;text-align:left;font-family:inherit;transition:all .15s;line-height:1.4}
+.opt:hover:not(:disabled){background:var(--pl);border-color:var(--p)}
+.opt.correct{background:var(--gl);border-color:var(--g);color:#27500A;font-weight:600}
+.opt.wrong{background:var(--rl);border-color:var(--r);color:var(--r)}
+.fb{padding:10px 13px;border-radius:8px;font-size:14px;margin-top:8px}
+.fb.ok{background:var(--gl);color:#27500A}
+.fb.fail{background:var(--rl);color:var(--r)}
+.btn{padding:8px 18px;background:var(--p);border:none;border-radius:8px;color:#fff;cursor:pointer;font-size:13px;font-family:inherit;font-weight:500;transition:background .15s}
+.btn:hover{background:var(--pd)}
+.btn-o{background:transparent;border:1px solid var(--p);color:var(--p)}
+.btn-o:hover{background:var(--pl)}
+.btn-g{background:var(--g);border:none}
+.score-row{display:flex;gap:8px;margin-bottom:13px;flex-wrap:wrap}
+.chip{padding:4px 13px;border-radius:20px;font-size:13px;font-weight:500}
+.chip-g{background:var(--gl);color:var(--g)}.chip-r{background:var(--rl);color:var(--r)}.chip-p{background:var(--pl);color:var(--pd)}
+.fill-inp{width:100%;padding:9px 13px;border:1px solid var(--bd);border-radius:8px;font-size:15px;font-family:inherit;background:var(--card);color:var(--tx);margin-bottom:7px}
+.fill-inp:focus{outline:none;border-color:var(--p)}
+.fill-acts{display:flex;gap:7px;margin-bottom:9px;flex-wrap:wrap}
+.m-btn{padding:9px 11px;border:1px solid var(--bd);border-radius:8px;background:var(--card);cursor:pointer;font-size:13px;font-family:inherit;text-align:center;transition:all .15s;line-height:1.3}
+.m-btn:hover:not([disabled]){background:var(--pl)}
+.m-btn.sel{background:var(--pl);border-color:var(--p);color:var(--pd);font-weight:600}
+.m-btn.matched{background:var(--gl);border-color:var(--g);color:#27500A;cursor:default}
+.m-btn.err{background:var(--rl);border-color:var(--r)}
+.irr-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:8px;margin:10px 0}
+.irr-card{background:var(--pl);border-radius:8px;padding:10px 13px;text-align:center}
+.irr-card .singular{font-size:15px;font-weight:700;color:var(--pd)}
+.irr-card .arrow{font-size:12px;color:var(--mu);margin:2px 0}
+.irr-card .plural{font-size:15px;font-weight:700;color:var(--t)}
+.irr-card .vn{font-size:12px;color:var(--mu);margin-top:3px}
+.drag-zone{min-height:40px;border:2px dashed var(--bd);border-radius:8px;padding:6px;display:flex;flex-wrap:wrap;gap:5px;transition:border-color .2s}
+.drag-zone.over{border-color:var(--p);background:var(--pl)}
+.drag-chip{padding:5px 12px;border-radius:20px;background:var(--pl);color:var(--pd);font-size:13px;cursor:grab;border:1px solid var(--bd);user-select:none;font-family:inherit}
+.drag-chip.placed{background:var(--gl);color:#27500A;border-color:var(--g);cursor:default}
+.drag-chip:active{cursor:grabbing}
+.sort-item{padding:10px 13px;border:1px solid var(--bd);border-radius:8px;background:var(--card);font-size:14px;cursor:pointer;transition:all .2s;margin-bottom:6px;display:flex;align-items:center;gap:8px}
+.sort-item:hover{background:var(--pl)}
+.sort-item.cat-c{border-left:4px solid var(--g)}
+.sort-item.cat-u{border-left:4px solid var(--r)}
+.sort-item.cat-a{border-left:4px solid var(--a)}
+.sort-item.cat-p{border-left:4px solid var(--p)}
+.sort-item.selected-c{background:var(--gl);border-color:var(--g)}
+.sort-item.selected-u{background:var(--rl);border-color:var(--r)}
+.sort-item.selected-a{background:var(--al);border-color:var(--a)}
+.sort-item.selected-p{background:var(--pl);border-color:var(--p)}
+.cat-btn{padding:7px 13px;border-radius:8px;border:1px solid var(--bd);background:var(--card);cursor:pointer;font-size:13px;font-family:inherit;transition:all .15s}
+.cat-btn:hover{background:var(--pl)}
+.cat-btn.chosen{font-weight:600}
+.progbar{height:5px;background:#e0ddd5;border-radius:3px;margin:7px 0}
+.progfill{height:100%;background:var(--p);border-radius:3px;transition:width .4s}
+.sentence-q{background:var(--pl);border-radius:10px;padding:13px;font-size:15px;line-height:2;margin-bottom:11px}
+.blank{display:inline-block;border-bottom:2px solid var(--p);min-width:70px;text-align:center;color:var(--p);font-weight:600;padding:0 4px}
+.err-list{font-size:13px;color:var(--r)}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>📚 Danh Từ Tiếng Anh — Trình độ A1/A2</h1>
+  <span class="score-pill" id="scorePill">⭐ 0 điểm</span>
+</header>
+
+<nav id="mainNav">
+  <button class="nb active" onclick="gotoSec('theory')">📖 Lý thuyết</button>
+  <button class="nb" onclick="gotoSec('irregular')">🔀 Danh từ bất quy tắc</button>
+  <button class="nb" onclick="gotoSec('ex1')">📝 BT1: Trắc nghiệm</button>
+  <button class="nb" onclick="gotoSec('ex2')">✍️ BT2: Điền từ</button>
+  <button class="nb" onclick="gotoSec('ex3')">🔗 BT3: Ghép đôi</button>
+  <button class="nb" onclick="gotoSec('ex4')">🗂️ BT4: Phân loại</button>
+  <button class="nb" onclick="gotoSec('ex5')">🔢 BT5: Số nhiều</button>
+  <button class="nb" onclick="gotoSec('ex6')">🧩 BT6: Chọn a/an/the</button>
+  <button class="nb" onclick="gotoSec('ex7')">🔍 BT7: Tìm lỗi sai</button>
+  <button class="nb" onclick="gotoSec('ex8')">📖 BT8: Điền câu</button>
+</nav>
+
+<!-- ===== THEORY ===== -->
+<div id="sec-theory" class="sec show">
+  <h2>📖 Lý thuyết đầy đủ về Danh Từ</h2>
+  <div class="tab-row" id="theory-tabs">
+    <div class="tab act" onclick="tTab('t1')">1. Định nghĩa</div>
+    <div class="tab" onclick="tTab('t2')">2. Phân loại</div>
+    <div class="tab" onclick="tTab('t3')">3. Đếm được</div>
+    <div class="tab" onclick="tTab('t4')">4. Số nhiều</div>
+    <div class="tab" onclick="tTab('t5')">5. Mạo từ a/an/the</div>
+    <div class="tab" onclick="tTab('t6')">6. Sở hữu</div>
+    <div class="tab" onclick="tTab('t7')">7. Vai trò câu</div>
+  </div>
+
+  <!-- T1 -->
+  <div id="t1">
+    <div class="card">
+      <div class="card-title">Danh từ (Noun) là gì?</div>
+      <div class="rule">Danh từ dùng để gọi tên <strong>người, đồ vật, con vật, địa điểm, cảm xúc, ý tưởng</strong>. Ký hiệu: <span class="badge bp">n</span></div>
+      <div class="g3" style="margin-top:11px">
+        <div class="tc tc-p"><div class="icon">👤</div><h4>Người</h4><p>teacher, boy, doctor, friend</p></div>
+        <div class="tc tc-t"><div class="icon">🐱</div><h4>Con vật / Đồ vật</h4><p>cat, book, table, car</p></div>
+        <div class="tc tc-g"><div class="icon">🏠</div><h4>Nơi chốn</h4><p>school, park, city, house</p></div>
+        <div class="tc tc-a"><div class="icon">💡</div><h4>Ý tưởng / Khái niệm</h4><p>happiness, love, freedom, idea</p></div>
+        <div class="tc tc-r"><div class="icon">🎭</div><h4>Cảm xúc</h4><p>joy, fear, sadness, anger</p></div>
+        <div class="tc tc-p" style="background:var(--tl);color:var(--t)"><div class="icon">⏰</div><h4>Thời gian</h4><p>morning, year, Monday, week</p></div>
+      </div>
+    </div>
+    <div class="card" style="margin-top:10px">
+      <div class="card-title">Ví dụ cơ bản A1/A2</div>
+      <div class="eg"><strong>People:</strong> a boy, a girl, a man, a woman, a teacher, a student</div>
+      <div class="eg"><strong>Animals:</strong> a cat, a dog, a bird, a fish, a horse</div>
+      <div class="eg"><strong>Things:</strong> a book, a pen, a chair, a table, a phone, a bag</div>
+      <div class="eg"><strong>Places:</strong> a school, a park, a city, a house, a shop</div>
+      <div class="eg"><strong>Abstract:</strong> love, happiness, time, money, music</div>
+    </div>
+  </div>
+
+  <!-- T2 -->
+  <div id="t2" style="display:none">
+    <div class="g2">
+      <div class="card">
+        <div class="card-title" style="color:var(--pd)">1. Danh từ chung (Common Nouns)</div>
+        <div class="rule">Tên chung cho một loại người, vật, nơi chốn. <strong>Không</strong> viết hoa.</div>
+        <div class="eg">dog, city, girl, teacher, car, book</div>
+        <div class="note">📌 Dùng a/an/the đứng trước: <em>a dog, the city, a teacher</em></div>
+      </div>
+      <div class="card">
+        <div class="card-title" style="color:var(--t)">2. Danh từ riêng (Proper Nouns)</div>
+        <div class="rule rule-t">Tên riêng của người, địa điểm, tổ chức. <strong>Luôn viết hoa</strong> chữ cái đầu.</div>
+        <div class="eg">Tom, Vietnam, London, Monday, English, Coca-Cola</div>
+        <div class="warn">❌ KHÔNG dùng a/an trước danh từ riêng<br>✅ I live in <strong>Vietnam</strong>. My name is <strong>Anna</strong>.</div>
+      </div>
+    </div>
+    <div class="g2">
+      <div class="card">
+        <div class="card-title" style="color:var(--g)">3. Danh từ cụ thể (Concrete Nouns)</div>
+        <div class="rule rule-g">Nhìn thấy, chạm được, nghe/ngửi/nếm được.</div>
+        <div class="eg">apple, music, flower, rain, fire, silk</div>
+      </div>
+      <div class="card">
+        <div class="card-title" style="color:var(--a)">4. Danh từ trừu tượng (Abstract Nouns)</div>
+        <div class="rule rule-a">Không thể nhìn thấy hay chạm được — chỉ cảm nhận.</div>
+        <div class="eg">love ❤️, happiness 😊, freedom 🕊️, time ⏰, idea 💡, fear 😨</div>
+        <div class="note">💡 Thường KHÔNG dùng a/an, không có số nhiều.<br><em>Love is beautiful. / Time is important.</em></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- T3 -->
+  <div id="t3" style="display:none">
+    <div class="g2">
+      <div class="card">
+        <div class="card-title" style="color:var(--g)">Danh từ đếm được (Countable)</div>
+        <div class="rule rule-g">Có thể đếm: 1, 2, 3... Có dạng số ít và số nhiều.</div>
+        <div class="tbl-wrap" style="margin-top:8px">
+          <table class="tbl">
+            <thead><tr><th>Số ít</th><th>Số nhiều</th><th>Nghĩa</th></tr></thead>
+            <tbody>
+              <tr><td>a book</td><td>two books</td><td>quyển sách</td></tr>
+              <tr><td>a cat</td><td>three cats</td><td>con mèo</td></tr>
+              <tr><td>a chair</td><td>five chairs</td><td>cái ghế</td></tr>
+              <tr><td>a student</td><td>many students</td><td>học sinh</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="note">📌 Số ít: dùng <strong>a / an / one</strong><br>📌 Số nhiều: dùng <strong>some / many / two...</strong></div>
+      </div>
+      <div class="card">
+        <div class="card-title" style="color:var(--r)">Danh từ không đếm được (Uncountable)</div>
+        <div class="rule rule-r">Không thể đếm trực tiếp. KHÔNG có số nhiều. Luôn dùng động từ số ít.</div>
+        <div class="tbl-wrap" style="margin-top:8px">
+          <table class="tbl">
+            <thead><tr><th>Từ</th><th>Nghĩa</th><th>Dùng đúng</th></tr></thead>
+            <tbody>
+              <tr><td>water</td><td>nước</td><td>a glass of water</td></tr>
+              <tr><td>milk</td><td>sữa</td><td>a cup of milk</td></tr>
+              <tr><td>rice</td><td>cơm/gạo</td><td>a bowl of rice</td></tr>
+              <tr><td>money</td><td>tiền</td><td>a lot of money</td></tr>
+              <tr><td>information</td><td>thông tin</td><td>some information</td></tr>
+              <tr><td>news</td><td>tin tức</td><td>good news</td></tr>
+              <tr><td>furniture</td><td>đồ nội thất</td><td>some furniture</td></tr>
+              <tr><td>luggage</td><td>hành lý</td><td>my luggage</td></tr>
+              <tr><td>advice</td><td>lời khuyên</td><td>a piece of advice</td></tr>
+              <tr><td>music</td><td>âm nhạc</td><td>beautiful music</td></tr>
+              <tr><td>time</td><td>thời gian</td><td>a lot of time</td></tr>
+              <tr><td>hair</td><td>tóc</td><td>long hair</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="warn">❌ one information / two moneys / three news<br>✅ The news <strong>is</strong> good. (không phải "are")</div>
+      </div>
+    </div>
+    <div class="card" style="margin-top:4px">
+      <div class="card-title">Lượng từ dùng với danh từ</div>
+      <div class="g2">
+        <div>
+          <div class="note">📦 <strong>Chỉ dùng với đếm được:</strong><br>many books, a few cats, several students, how many?</div>
+        </div>
+        <div>
+          <div class="note">🫙 <strong>Chỉ dùng với không đếm được:</strong><br>much water, a little milk, some rice, how much?</div>
+        </div>
+      </div>
+      <div class="eg" style="margin-top:8px"><strong>Dùng được với cả hai:</strong> some, any, a lot of, lots of, no, enough<br>
+      → some books / some water &nbsp;|&nbsp; any cats / any milk</div>
+    </div>
+  </div>
+
+  <!-- T4 -->
+  <div id="t4" style="display:none">
+    <div class="card">
+      <div class="card-title">Quy tắc thêm -s / -es tạo số nhiều</div>
+      <div class="tbl-wrap">
+        <table class="tbl">
+          <thead><tr><th>Quy tắc</th><th>Điều kiện</th><th>Ví dụ</th></tr></thead>
+          <tbody>
+            <tr><td><span class="badge bp">+ s</span></td><td>Hầu hết các từ</td><td>cat→cats, book→books, pen→pens, dog→dogs</td></tr>
+            <tr><td><span class="badge bt">+ es</span></td><td>Tận cùng: s, ss, sh, ch, x, o</td><td>bus→buses, class→classes, dish→dishes, watch→watches, box→boxes, tomato→tomatoes</td></tr>
+            <tr><td><span class="badge bg">y → ies</span></td><td>phụ âm + y</td><td>fly→flies, baby→babies, city→cities, country→countries, story→stories</td></tr>
+            <tr><td><span class="badge ba">y → ys</span></td><td>nguyên âm (a,e,i,o,u) + y</td><td>boy→boys, day→days, key→keys, toy→toys</td></tr>
+            <tr><td><span class="badge br">f/fe → ves</span></td><td>tận cùng -f hoặc -fe</td><td>leaf→leaves, knife→knives, wife→wives, wolf→wolves, shelf→shelves, loaf→loaves</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <div class="card" style="margin-top:8px">
+      <div class="card-title">⚠️ Ngoại lệ: tận cùng -o chỉ thêm -s</div>
+      <div class="eg">photo→photos &nbsp;|&nbsp; radio→radios &nbsp;|&nbsp; piano→pianos &nbsp;|&nbsp; bamboo→bamboos &nbsp;|&nbsp; zoo→zoos</div>
+    </div>
+    <div class="card" style="margin-top:8px">
+      <div class="card-title">⚠️ Ngoại lệ: f/fe giữ nguyên + s</div>
+      <div class="eg">roof→roofs &nbsp;|&nbsp; proof→proofs &nbsp;|&nbsp; chef→chefs &nbsp;|&nbsp; safe→safes &nbsp;|&nbsp; cliff→cliffs</div>
+    </div>
+    <div class="card" style="margin-top:8px">
+      <div class="card-title">🔴 Danh từ bất quy tắc — phải học thuộc</div>
+      <div class="irr-grid" id="irr-preview"></div>
+      <div style="margin-top:10px"><button class="btn" onclick="gotoSec('irregular')">Xem đầy đủ 40+ từ bất quy tắc →</button></div>
+    </div>
+  </div>
+
+  <!-- T5 -->
+  <div id="t5" style="display:none">
+    <div class="g2">
+      <div class="card">
+        <div class="card-title">Mạo từ A / AN</div>
+        <div class="rule"><strong>A</strong> — trước phụ âm (b,c,d,f,g...)<br><strong>AN</strong> — trước nguyên âm (a,e,i,o,u)</div>
+        <div class="tbl-wrap" style="margin-top:8px">
+          <table class="tbl">
+            <thead><tr><th>A + phụ âm</th><th>AN + nguyên âm</th></tr></thead>
+            <tbody>
+              <tr><td>a book 📚</td><td>an apple 🍎</td></tr>
+              <tr><td>a cat 🐱</td><td>an egg 🥚</td></tr>
+              <tr><td>a dog 🐶</td><td>an idea 💡</td></tr>
+              <tr><td>a pen 🖊️</td><td>an orange 🍊</td></tr>
+              <tr><td>a table 🪑</td><td>an umbrella ☂️</td></tr>
+              <tr><td>a student</td><td>an ant</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="note">📌 Dựa vào <strong>âm đọc</strong>, không phải chữ viết!<br>→ an hour (h câm) | a university (đọc /juː/)</div>
+        <div class="warn">❌ KHÔNG dùng a/an với danh từ không đếm được<br>❌ a water, an information, a money</div>
+      </div>
+      <div class="card">
+        <div class="card-title">Mạo từ THE</div>
+        <div class="rule rule-t">Dùng THE khi cả người nói và người nghe đều biết đang nói về cái gì.</div>
+        <div class="eg">I have <strong>a</strong> dog. <strong>The</strong> dog is white.<br>(lần đầu = a, lần sau = the)</div>
+        <div class="eg">Please close <strong>the</strong> door.<br>(chỉ có một cái cửa đó)</div>
+        <div class="eg"><strong>The</strong> sun, <strong>the</strong> moon, <strong>the</strong> sky<br>(duy nhất trên thế giới)</div>
+        <div class="warn">❌ KHÔNG dùng THE với:<br>• Danh từ riêng: ❌ the Vietnam → ✅ Vietnam<br>• Bữa ăn: have breakfast (không phải the breakfast)<br>• Môn học: I study Math (không phải the Math)</div>
+      </div>
+    </div>
+    <div class="card" style="margin-top:4px">
+      <div class="card-title">Không dùng mạo từ (Zero Article)</div>
+      <div class="tbl-wrap">
+        <table class="tbl">
+          <thead><tr><th>Trường hợp</th><th>Ví dụ đúng</th></tr></thead>
+          <tbody>
+            <tr><td>Danh từ không đếm được (nói chung)</td><td>Water is important. / I love music.</td></tr>
+            <tr><td>Danh từ số nhiều (nói chung)</td><td>Dogs are friendly. / I like apples.</td></tr>
+            <tr><td>Tên người, thành phố, nước</td><td>Anna lives in France.</td></tr>
+            <tr><td>Ngôn ngữ, môn học, thể thao</td><td>She speaks English. / I play football.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- T6 -->
+  <div id="t6" style="display:none">
+    <div class="g2">
+      <div class="card">
+        <div class="card-title">Sở hữu cách — 's</div>
+        <div class="rule"><strong>Danh từ sở hữu + 's + danh từ bị sở hữu</strong></div>
+        <div class="eg">Tom's bag — cái túi của Tom<br>Mary's book — quyển sách của Mary<br>the cat's tail — cái đuôi của con mèo<br>my mother's car — xe của mẹ tôi</div>
+        <div class="note">📌 Số nhiều tận cùng -s: chỉ thêm dấu '<br>→ the boys' school (trường của các cậu bé)<br>→ the students' bags</div>
+        <div class="note">📌 Số nhiều KHÔNG tận cùng -s: thêm 's<br>→ the children's room<br>→ the men's team</div>
+        <div class="warn">✅ Dùng cho người, con vật có tri giác</div>
+      </div>
+      <div class="card">
+        <div class="card-title">Cụm sở hữu với "of"</div>
+        <div class="rule rule-t"><strong>the + danh từ bị sở hữu + of + danh từ sở hữu</strong></div>
+        <div class="eg">the cover of the book — bìa sách<br>the legs of the table — chân bàn<br>the name of the city — tên thành phố<br>the door of the house — cửa nhà</div>
+        <div class="warn">✅ Dùng cho đồ vật, vật vô tri vô giác<br>❌ the table's legs → ✅ the legs of the table</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- T7 -->
+  <div id="t7" style="display:none">
+    <div class="card">
+      <div class="card-title">5 Vai trò của danh từ trong câu</div>
+      <div class="tbl-wrap">
+        <table class="tbl">
+          <thead><tr><th>Vai trò</th><th>Ký hiệu</th><th>Ví dụ A1/A2</th><th>Giải thích</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Chủ ngữ</strong></td><td><span class="badge bg">S</span></td><td><em>The <strong>dog</strong> is big.</em></td><td>dog — chủ thể của câu</td></tr>
+            <tr><td><strong>Tân ngữ</strong></td><td><span class="badge bt">O</span></td><td><em>I have a <strong>book</strong>.</em></td><td>book — đối tượng của hành động</td></tr>
+            <tr><td><strong>Bổ ngữ chủ ngữ</strong></td><td><span class="badge bp">SC</span></td><td><em>She is a <strong>teacher</strong>.</em></td><td>teacher bổ nghĩa cho She</td></tr>
+            <tr><td><strong>Sau giới từ</strong></td><td><span class="badge ba">PP</span></td><td><em>in the <strong>park</strong>, on the <strong>table</strong></em></td><td>park/table sau giới từ in/on</td></tr>
+            <tr><td><strong>Bổ ngữ tân ngữ</strong></td><td><span class="badge br">OC</span></td><td><em>They call me <strong>Tom</strong>.</em></td><td>Tom bổ nghĩa cho me</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <div class="card" style="margin-top:8px">
+      <div class="card-title">Phân tích câu mẫu A1/A2</div>
+      <div class="eg"><strong>My dog</strong> [S] likes <strong>bones</strong> [O] in <strong>the garden</strong> [PP].</div>
+      <div class="eg"><strong>Anna</strong> [S] is a <strong>student</strong> [SC] at <strong>the school</strong> [PP].</div>
+      <div class="eg">We call her <strong>Princess</strong> [OC] because she is a lovely <strong>cat</strong> [SC].</div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== IRREGULAR ===== -->
+<div id="sec-irregular" class="sec">
+  <h2>🔀 Danh từ bất quy tắc thường dùng</h2>
+  <div class="card">
+    <div class="card-title">Nhóm 1 — Đổi nguyên âm (Vowel Change)</div>
+    <div class="irr-grid" id="irr-g1"></div>
+  </div>
+  <div class="card" style="margin-top:8px">
+    <div class="card-title">Nhóm 2 — Thêm -en / -ren</div>
+    <div class="irr-grid" id="irr-g2"></div>
+  </div>
+  <div class="card" style="margin-top:8px">
+    <div class="card-title">Nhóm 3 — Không thay đổi (Same Form)</div>
+    <div class="irr-grid" id="irr-g3"></div>
+  </div>
+  <div class="card" style="margin-top:8px">
+    <div class="card-title">Nhóm 4 — f/fe → ves</div>
+    <div class="irr-grid" id="irr-g4"></div>
+  </div>
+  <div class="card" style="margin-top:8px">
+    <div class="card-title">Nhóm 5 — Dạng đặc biệt khác</div>
+    <div class="irr-grid" id="irr-g5"></div>
+  </div>
+  <div class="card" style="margin-top:8px">
+    <div class="card-title">💡 Danh từ trông như số nhiều nhưng dùng động từ số ÍT</div>
+    <div class="irr-grid" id="irr-g6"></div>
+  </div>
+</div>
+
+<!-- ===== EX1: QUIZ ===== -->
+<div id="sec-ex1" class="sec">
+  <h2>📝 Bài tập 1: Trắc nghiệm Lý thuyết</h2>
+  <div class="score-row">
+    <span class="chip chip-g" id="q1-c">✓ 0</span>
+    <span class="chip chip-r" id="q1-w">✗ 0</span>
+    <span class="chip chip-p" id="q1-t">Tổng: 0</span>
+  </div>
+  <div id="ex1-wrap"></div>
+</div>
+
+<!-- ===== EX2: FILL ===== -->
+<div id="sec-ex2" class="sec">
+  <h2>✍️ Bài tập 2: Điền từ vào chỗ trống</h2>
+  <div class="score-row">
+    <span class="chip chip-g" id="f2-c">✓ 0</span>
+    <span class="chip chip-r" id="f2-w">✗ 0</span>
+    <span class="chip chip-p" id="f2-t">Tổng: 0</span>
+  </div>
+  <div id="ex2-wrap"></div>
+</div>
+
+<!-- ===== EX3: MATCH ===== -->
+<div id="sec-ex3" class="sec">
+  <h2>🔗 Bài tập 3: Ghép đôi Anh — Việt</h2>
+  <div id="ex3-wrap"></div>
+</div>
+
+<!-- ===== EX4: SORT ===== -->
+<div id="sec-ex4" class="sec">
+  <h2>🗂️ Bài tập 4: Phân loại danh từ</h2>
+  <div id="ex4-wrap"></div>
+</div>
+
+<!-- ===== EX5: PLURAL ===== -->
+<div id="sec-ex5" class="sec">
+  <h2>🔢 Bài tập 5: Viết dạng số nhiều</h2>
+  <div class="score-row">
+    <span class="chip chip-g" id="f5-c">✓ 0</span>
+    <span class="chip chip-r" id="f5-w">✗ 0</span>
+    <span class="chip chip-p" id="f5-t">Tổng: 0</span>
+  </div>
+  <div id="ex5-wrap"></div>
+</div>
+
+<!-- ===== EX6: A/AN/THE ===== -->
+<div id="sec-ex6" class="sec">
+  <h2>🧩 Bài tập 6: Chọn a / an / the / ∅</h2>
+  <div class="score-row">
+    <span class="chip chip-g" id="f6-c">✓ 0</span>
+    <span class="chip chip-r" id="f6-w">✗ 0</span>
+    <span class="chip chip-p" id="f6-t">Tổng: 0</span>
+  </div>
+  <div id="ex6-wrap"></div>
+</div>
+
+<!-- ===== EX7: ERROR ===== -->
+<div id="sec-ex7" class="sec">
+  <h2>🔍 Bài tập 7: Tìm và sửa lỗi sai</h2>
+  <div class="score-row">
+    <span class="chip chip-g" id="f7-c">✓ 0</span>
+    <span class="chip chip-r" id="f7-w">✗ 0</span>
+  </div>
+  <div id="ex7-wrap"></div>
+</div>
+
+<!-- ===== EX8: SENTENCE ===== -->
+<div id="sec-ex8" class="sec">
+  <h2>📖 Bài tập 8: Điền danh từ đúng vào câu</h2>
+  <div class="score-row">
+    <span class="chip chip-g" id="f8-c">✓ 0</span>
+    <span class="chip chip-r" id="f8-w">✗ 0</span>
+    <span class="chip chip-p" id="f8-t">Tổng: 0</span>
+  </div>
+  <div id="ex8-wrap"></div>
+</div>
+
+<script>
+// ========== DATA ==========
+const IRR = {
+  g1:[
+    {s:"man",p:"men",vn:"người đàn ông"},
+    {s:"woman",p:"women",vn:"người phụ nữ"},
+    {s:"tooth",p:"teeth",vn:"cái răng"},
+    {s:"foot",p:"feet",vn:"bàn chân"},
+    {s:"goose",p:"geese",vn:"con ngỗng"},
+    {s:"mouse",p:"mice",vn:"con chuột"},
+    {s:"louse",p:"lice",vn:"con chấy/rận"},
+  ],
+  g2:[
+    {s:"child",p:"children",vn:"đứa trẻ"},
+    {s:"ox",p:"oxen",vn:"con bò đực"},
+  ],
+  g3:[
+    {s:"fish",p:"fish",vn:"con cá"},
+    {s:"sheep",p:"sheep",vn:"con cừu"},
+    {s:"deer",p:"deer",vn:"con hươu/nai"},
+    {s:"moose",p:"moose",vn:"con nai sừng tấm"},
+    {s:"series",p:"series",vn:"loạt, series"},
+    {s:"species",p:"species",vn:"loài"},
+    {s:"aircraft",p:"aircraft",vn:"máy bay"},
+  ],
+  g4:[
+    {s:"leaf",p:"leaves",vn:"chiếc lá"},
+    {s:"knife",p:"knives",vn:"con dao"},
+    {s:"wife",p:"wives",vn:"người vợ"},
+    {s:"life",p:"lives",vn:"cuộc sống"},
+    {s:"wolf",p:"wolves",vn:"con chó sói"},
+    {s:"shelf",p:"shelves",vn:"cái kệ"},
+    {s:"half",p:"halves",vn:"một nửa"},
+    {s:"loaf",p:"loaves",vn:"ổ bánh mì"},
+    {s:"thief",p:"thieves",vn:"tên trộm"},
+    {s:"scarf",p:"scarves",vn:"khăn quàng cổ"},
+  ],
+  g5:[
+    {s:"person",p:"people",vn:"người"},
+    {s:"policeman",p:"policemen",vn:"cảnh sát (nam)"},
+    {s:"policewoman",p:"policewomen",vn:"cảnh sát (nữ)"},
+    {s:"fireman",p:"firemen",vn:"lính cứu hỏa"},
+    {s:"postman",p:"postmen",vn:"người đưa thư"},
+    {s:"die",p:"dice",vn:"con xúc xắc"},
+  ],
+  g6:[
+    {s:"news",p:"news (is)",vn:"tin tức"},
+    {s:"mathematics",p:"maths (is)",vn:"toán học"},
+    {s:"physics",p:"physics (is)",vn:"vật lý"},
+    {s:"economics",p:"economics (is)",vn:"kinh tế học"},
+    {s:"politics",p:"politics (is)",vn:"chính trị học"},
+  ]
+};
+
+const IRR_PREVIEW = [
+  {s:"man",p:"men",vn:"đàn ông"},
+  {s:"child",p:"children",vn:"trẻ em"},
+  {s:"tooth",p:"teeth",vn:"răng"},
+  {s:"foot",p:"feet",vn:"bàn chân"},
+  {s:"mouse",p:"mice",vn:"chuột"},
+  {s:"sheep",p:"sheep",vn:"cừu"},
+];
+
+const QUIZ_DATA = [
+  {q:"Từ nào là danh từ <strong>không đếm được</strong>?",opts:["information","book","pen","chair"],a:"information"},
+  {q:"'a/an' chỉ dùng với danh từ:",opts:["đếm được số ít","đếm được số nhiều","không đếm được","tất cả"],a:"đếm được số ít"},
+  {q:"Câu nào ĐÚNG?",opts:["The news is good.","The news are good.","A news is good.","Newses are good."],a:"The news is good."},
+  {q:"Danh từ nào là danh từ <strong>trừu tượng</strong>?",opts:["happiness","table","cat","school"],a:"happiness"},
+  {q:"Số nhiều của 'child' là:",opts:["childs","childes","children","childrens"],a:"children"},
+  {q:"Câu nào dùng đúng mạo từ?",opts:["She is an teacher.","He has a umbrella.","I eat an apple.","It is a egg."],a:"I eat an apple."},
+  {q:"Số nhiều của 'leaf' là:",opts:["leafs","leafes","leaves","leavs"],a:"leaves"},
+  {q:"Trong câu 'She is a teacher', danh từ 'teacher' là:",opts:["Chủ ngữ","Tân ngữ","Bổ ngữ chủ ngữ","Sau giới từ"],a:"Bổ ngữ chủ ngữ"},
+  {q:"'The boys' school' — dấu ' đứng sau boys vì:",opts:["boys số nhiều tận cùng s","boys là danh từ riêng","boys là không đếm được","boys là số ít"],a:"boys số nhiều tận cùng s"},
+  {q:"Từ nào KHÔNG đếm được?",opts:["apple","water","car","dog"],a:"water"},
+  {q:"Số nhiều của 'goose' là:",opts:["gooses","geese","gooseys","goosies"],a:"geese"},
+  {q:"Câu nào ĐÚNG về sở hữu?",opts:["the book's cover","the cover of the book","the cover's book","of the cover book"],a:"the cover of the book"},
+  {q:"Số nhiều của 'city' là:",opts:["citys","cityes","cities","city"],a:"cities"},
+  {q:"Chọn câu đúng:",opts:["I have many informations.","She gives me an advice.","We need some water.","There are much chairs."],a:"We need some water."},
+  {q:"'An hour' — dùng 'an' vì:",opts:["hour bắt đầu bằng h","âm đọc của hour bắt đầu bằng /aʊ/ (nguyên âm)","hour là không đếm được","hour là danh từ riêng"],a:"âm đọc của hour bắt đầu bằng /aʊ/ (nguyên âm)"},
+];
+
+const FILL_DATA = [
+  {hint:"I have two ___ (cat) at home.",blank:"cats",vn:"Con mèo"},
+  {hint:"She carries three ___ (bag) to school.",blank:"bags",vn:"Cái túi"},
+  {hint:"The ___ (child) are playing in the park.",blank:"children",vn:"Đứa trẻ"},
+  {hint:"I brush my ___ (tooth) every morning.",blank:"teeth",vn:"Cái răng"},
+  {hint:"There are five ___ (woman) in the room.",blank:"women",vn:"Phụ nữ"},
+  {hint:"The farmer has many ___ (sheep) on his farm.",blank:"sheep",vn:"Con cừu"},
+  {hint:"She put the books on the ___ (shelf).",blank:"shelves",vn:"Cái kệ"},
+  {hint:"I need a ___ (knife) to cut the bread.",blank:"knife",vn:"Con dao"},
+  {hint:"We saw three ___ (mouse) in the kitchen.",blank:"mice",vn:"Con chuột"},
+  {hint:"The two ___ (man) are waiting outside.",blank:"men",vn:"Đàn ông"},
+  {hint:"The autumn ___ (leaf) are beautiful.",blank:"leaves",vn:"Chiếc lá"},
+  {hint:"There are many ___ (fish) in the lake.",blank:"fish",vn:"Con cá"},
+];
+
+const MATCH_DATA = [
+  {en:"book",vn:"quyển sách"},{en:"dog",vn:"con chó"},{en:"school",vn:"trường học"},
+  {en:"happiness",vn:"hạnh phúc"},{en:"water",vn:"nước"},{en:"teacher",vn:"giáo viên"},
+  {en:"children",vn:"những đứa trẻ"},{en:"leaves",vn:"những chiếc lá"},
+  {en:"mice",vn:"những con chuột"},{en:"feet",vn:"những bàn chân"},
+];
+
+const SORT_DATA = [
+  {w:"dog",cat:"C",label:"Đếm được",vn:"con chó"},
+  {w:"water",cat:"U",label:"Không đếm được",vn:"nước"},
+  {w:"London",cat:"P",label:"Danh từ riêng",vn:"London"},
+  {w:"happiness",cat:"A",label:"Trừu tượng",vn:"hạnh phúc"},
+  {w:"book",cat:"C",label:"Đếm được",vn:"quyển sách"},
+  {w:"music",cat:"U",label:"Không đếm được",vn:"âm nhạc"},
+  {w:"Anna",cat:"P",label:"Danh từ riêng",vn:"Anna"},
+  {w:"freedom",cat:"A",label:"Trừu tượng",vn:"tự do"},
+  {w:"table",cat:"C",label:"Đếm được",vn:"cái bàn"},
+  {w:"milk",cat:"U",label:"Không đếm được",vn:"sữa"},
+  {w:"Monday",cat:"P",label:"Danh từ riêng",vn:"Thứ Hai"},
+  {w:"love",cat:"A",label:"Trừu tượng",vn:"tình yêu"},
+  {w:"cat",cat:"C",label:"Đếm được",vn:"con mèo"},
+  {w:"rice",cat:"U",label:"Không đếm được",vn:"gạo/cơm"},
+  {w:"Paris",cat:"P",label:"Danh từ riêng",vn:"Paris"},
+  {w:"idea",cat:"A",label:"Trừu tượng",vn:"ý tưởng"},
+];
+
+const PLURAL_DATA = [
+  {q:"person",a:"people",vn:"người"},{q:"woman",a:"women",vn:"phụ nữ"},
+  {q:"child",a:"children",vn:"trẻ em"},{q:"tooth",a:"teeth",vn:"răng"},
+  {q:"foot",a:"feet",vn:"bàn chân"},{q:"goose",a:"geese",vn:"ngỗng"},
+  {q:"mouse",a:"mice",vn:"chuột"},{q:"leaf",a:"leaves",vn:"lá"},
+  {q:"knife",a:"knives",vn:"dao"},{q:"country",a:"countries",vn:"đất nước"},
+  {q:"fly",a:"flies",vn:"ruồi"},{q:"box",a:"boxes",vn:"hộp"},
+  {q:"dish",a:"dishes",vn:"đĩa/món ăn"},{q:"watch",a:"watches",vn:"đồng hồ đeo tay"},
+  {q:"sheep",a:"sheep",vn:"cừu"},{q:"photo",a:"photos",vn:"ảnh"},
+  {q:"baby",a:"babies",vn:"em bé"},{q:"city",a:"cities",vn:"thành phố"},
+  {q:"shelf",a:"shelves",vn:"kệ"},{q:"fish",a:"fish",vn:"cá"},
+];
+
+const ARTICLE_DATA = [
+  {sentence:"She has ___ dog.",blank:"a",opts:["a","an","the","∅"]},
+  {sentence:"___ dog is white and very cute.",blank:"The",opts:["A","An","The","∅"]},
+  {sentence:"I eat ___ apple every day.",blank:"an",opts:["a","an","the","∅"]},
+  {sentence:"I live in ___ Vietnam.",blank:"∅",opts:["a","an","the","∅"]},
+  {sentence:"Please close ___ door.",blank:"the",opts:["a","an","the","∅"]},
+  {sentence:"She is ___ teacher.",blank:"a",opts:["a","an","the","∅"]},
+  {sentence:"I drink ___ water every morning.",blank:"∅",opts:["a","an","the","∅"]},
+  {sentence:"___ sun is very hot today.",blank:"The",opts:["A","An","The","∅"]},
+  {sentence:"He has ___ umbrella.",blank:"an",opts:["a","an","the","∅"]},
+  {sentence:"___ dogs are friendly animals.",blank:"∅",opts:["A","An","The","∅"]},
+  {sentence:"I play ___ football after school.",blank:"∅",opts:["a","an","the","∅"]},
+  {sentence:"It took ___ hour to get there.",blank:"an",opts:["a","an","the","∅"]},
+];
+
+const ERROR_DATA = [
+  {sentence:"There are many informations about this topic.",wrong:"informations",correct:"information",explain:"'information' là không đếm được — không có dạng số nhiều"},
+  {sentence:"I need a advice from my teacher.",wrong:"a advice",correct:"some advice",explain:"'advice' không đếm được — dùng 'some advice' hoặc 'a piece of advice'"},
+  {sentence:"The news are very bad today.",wrong:"are",correct:"is",explain:"'news' trông như số nhiều nhưng luôn dùng động từ số ÍT"},
+  {sentence:"She has three childs at home.",wrong:"childs",correct:"children",explain:"'children' là số nhiều bất quy tắc của 'child'"},
+  {sentence:"I brushed my tooths this morning.",wrong:"tooths",correct:"teeth",explain:"'teeth' là số nhiều bất quy tắc của 'tooth'"},
+  {sentence:"He is an university student.",wrong:"an university",correct:"a university",explain:"'university' đọc bắt đầu /juː/ (phụ âm) → dùng 'a', không phải 'an'"},
+  {sentence:"The cat's of my friend is very cute.",wrong:"cat's of",correct:"my friend's cat",explain:"Dùng sở hữu cách đúng: 'my friend's cat'"},
+  {sentence:"I have a lot of furnitures in my house.",wrong:"furnitures",correct:"furniture",explain:"'furniture' là không đếm được — không có số nhiều"},
+  {sentence:"She saw three sheeps on the farm.",wrong:"sheeps",correct:"sheep",explain:"'sheep' là bất quy tắc — số ít và số nhiều đều là 'sheep'"},
+  {sentence:"I like musics very much.",wrong:"musics",correct:"music",explain:"'music' là không đếm được — không có số nhiều"},
+];
+
+const SENTENCE_DATA = [
+  {sentence:"I have a ___ and a ___.",words:["cat","dog"],vn:"Tôi có một con mèo và một con chó.",ans:["cat","dog"]},
+  {sentence:"The ___ are playing in the park.",words:["children","teacher","book"],vn:"Những đứa trẻ đang chơi trong công viên.",ans:["children"]},
+  {sentence:"She drinks a glass of ___ every morning.",words:["water","milk","juice"],vn:"Cô ấy uống một ly ___ mỗi sáng.",ans:["water","milk","juice"]},
+  {sentence:"There is some ___ on the table.",words:["rice","apple","cup"],vn:"Có một chút ___ trên bàn.",ans:["rice"]},
+  {sentence:"He cleans his ___ twice a day.",words:["tooth","teeth","toothes"],vn:"Anh ấy đánh răng hai lần một ngày.",ans:["teeth"]},
+  {sentence:"I carry my ___ to school every day.",words:["bag","bags","a bags"],vn:"Tôi mang túi đến trường mỗi ngày.",ans:["bag"]},
+  {sentence:"The ___ is very important for our health.",words:["water","waters","a water"],vn:"Nước rất quan trọng cho sức khỏe của chúng ta.",ans:["water"]},
+  {sentence:"Two ___ are sitting on the bench.",words:["womans","women","womes"],vn:"Hai người phụ nữ đang ngồi trên ghế dài.",ans:["women"]},
+];
+
+// ========== STATE ==========
+let totalScore=0;
+let qState={idx:0,c:0,w:0,ans:false,list:[]};
+let f2State={idx:0,c:0,w:0,ans:false,list:[]};
+let f5State={idx:0,c:0,w:0,ans:false,list:[]};
+let f6State={idx:0,c:0,w:0,ans:false,list:[]};
+let f7State={idx:0,c:0,w:0,ans:false,list:[]};
+let f8State={idx:0,c:0,w:0,ans:false,list:[]};
+let matchSt={sel:null,matched:new Set(),words:[],meanings:[]};
+let sortSt={choices:{},done:false};
+
+function sh(a){return a.slice().sort(()=>Math.random()-.5);}
+function esc(s){return String(s).replace(/'/g,"\\'").replace(/"/g,"&quot;");}
+function addScore(n){totalScore+=n;document.getElementById('scorePill').textContent='⭐ '+totalScore+' điểm';}
+
+// ========== THEORY TABS ==========
+function tTab(id){
+  const tabs=['t1','t2','t3','t4','t5','t6','t7'];
+  tabs.forEach(t=>document.getElementById(t).style.display=t===id?'block':'none');
+  document.querySelectorAll('#theory-tabs .tab').forEach((el,i)=>{
+    el.className='tab'+(tabs[i]===id?' act':'');
+  });
+  if(id==='t4'){
+    const el=document.getElementById('irr-preview');
+    if(el&&!el.hasChildNodes())el.innerHTML=IRR_PREVIEW.map(renderIrrCard).join('');
+  }
+}
+
+function renderIrrCard(item){
+  return `<div class="irr-card"><div class="singular">${item.s}</div><div class="arrow">↓</div><div class="plural">${item.p}</div><div class="vn">${item.vn}</div></div>`;
+}
+
+function renderIrrSection(){
+  Object.keys(IRR).forEach((k,i)=>{
+    const el=document.getElementById('irr-'+k);
+    if(el)el.innerHTML=IRR[k].map(renderIrrCard).join('');
+  });
+}
+
+// ========== SECTION ROUTING ==========
+function gotoSec(id){
+  document.querySelectorAll('.sec').forEach(s=>s.className='sec');
+  document.getElementById('sec-'+id).className='sec show';
+  document.querySelectorAll('.nb').forEach(b=>{
+    b.className='nb'+(b.getAttribute('onclick')==="gotoSec('"+id+"')"?' active':'');
+  });
+  if(id==='irregular')renderIrrSection();
+  if(id==='ex1'&&!qState.list.length){qState.list=sh(QUIZ_DATA);renderEx1();}
+  else if(id==='ex1')renderEx1();
+  if(id==='ex2'&&!f2State.list.length){f2State.list=sh(FILL_DATA);renderEx2();}
+  else if(id==='ex2')renderEx2();
+  if(id==='ex3')initMatch();
+  if(id==='ex4')initSort();
+  if(id==='ex5'&&!f5State.list.length){f5State.list=sh(PLURAL_DATA);renderEx5();}
+  else if(id==='ex5')renderEx5();
+  if(id==='ex6'&&!f6State.list.length){f6State.list=sh(ARTICLE_DATA);renderEx6();}
+  else if(id==='ex6')renderEx6();
+  if(id==='ex7'&&!f7State.list.length){f7State.list=sh(ERROR_DATA);renderEx7();}
+  else if(id==='ex7')renderEx7();
+  if(id==='ex8'&&!f8State.list.length){f8State.list=sh(SENTENCE_DATA);renderEx8();}
+  else if(id==='ex8')renderEx8();
+}
+
+// ========== EX1: QUIZ ==========
+function renderEx1(){
+  const s=qState;
+  if(s.idx>=s.list.length){
+    document.getElementById('ex1-wrap').innerHTML=`<div class="fb ok" style="font-size:15px;padding:14px">🎉 Hoàn thành! Đúng ${s.c}/${s.list.length} câu. <button class="btn" style="margin-top:10px" onclick="restartEx('q')">Làm lại</button></div>`;return;
+  }
+  const q=s.list[s.idx];
+  const opts=sh(q.opts);
+  const pct=Math.round(s.idx/s.list.length*100);
+  document.getElementById('ex1-wrap').innerHTML=`
+    <div class="progbar"><div class="progfill" style="width:${pct}%"></div></div>
+    <div style="font-size:12px;color:var(--mu);margin-bottom:10px">Câu ${s.idx+1}/${s.list.length}</div>
+    <div class="quiz-q">
+      <div class="q-txt">${q.q}</div>
+      <div class="opts">${opts.map(o=>`<button class="opt" onclick="ansQ(this,'${esc(o)}','${esc(q.a)}')">${o}</button>`).join('')}</div>
+      <div id="q1-fb"></div>
+      <button class="btn" id="q1-next" style="display:none;margin-top:10px" onclick="nextEx('q')">Câu tiếp →</button>
+    </div>`;
+}
+function ansQ(btn,chosen,correct){
+  if(qState.ans)return;
+  qState.ans=true;
+  document.querySelectorAll('#ex1-wrap .opt').forEach(b=>b.disabled=true);
+  if(chosen===correct){qState.c++;btn.classList.add('correct');document.getElementById('q1-fb').innerHTML=`<div class="fb ok">✅ Chính xác!</div>`;addScore(5);}
+  else{qState.w++;btn.classList.add('wrong');document.querySelectorAll('#ex1-wrap .opt').forEach(b=>{if(b.textContent.trim()===correct)b.classList.add('correct');});document.getElementById('q1-fb').innerHTML=`<div class="fb fail">❌ Đáp án đúng: <strong>${correct}</strong></div>`;}
+  document.getElementById('q1-c').textContent='✓ '+qState.c;
+  document.getElementById('q1-w').textContent='✗ '+qState.w;
+  document.getElementById('q1-t').textContent='Tổng: '+(qState.c+qState.w);
+  document.getElementById('q1-next').style.display='inline-block';
+}
+
+// ========== EX2: FILL ==========
+function renderEx2(){
+  const s=f2State;
+  if(s.idx>=s.list.length){
+    document.getElementById('ex2-wrap').innerHTML=`<div class="fb ok" style="font-size:15px;padding:14px">🎉 Xong! Đúng ${s.c}/${s.list.length} câu. <button class="btn" style="margin-top:10px" onclick="restartEx('f2')">Làm lại</button></div>`;return;
+  }
+  const q=s.list[s.idx];
+  const pct=Math.round(s.idx/s.list.length*100);
+  document.getElementById('ex2-wrap').innerHTML=`
+    <div class="progbar"><div class="progfill" style="width:${pct}%"></div></div>
+    <div style="font-size:12px;color:var(--mu);margin-bottom:10px">Câu ${s.idx+1}/${s.list.length}</div>
+    <div class="quiz-q">
+      <div class="q-txt">${q.hint}<br><span style="font-size:12px;color:var(--mu)">(${q.vn})</span></div>
+      <input class="fill-inp" id="f2-inp" type="text" placeholder="Nhập đáp án..." autocomplete="off">
+      <div class="fill-acts">
+        <button class="btn" onclick="checkFill2('${esc(q.blank)}')">Kiểm tra</button>
+        <button class="btn btn-o" onclick="hintF('f2-inp','${esc(q.blank)}')">💡 Gợi ý</button>
+      </div>
+      <div id="f2-fb"></div>
+      <button class="btn" id="f2-next" style="display:none;margin-top:10px" onclick="nextEx('f2')">Câu tiếp →</button>
+    </div>`;
+  setupFill('f2-inp',q.blank,'checkFill2');
+}
+function checkFill2(correct){
+  if(f2State.ans)return;
+  f2State.ans=true;
+  const inp=document.getElementById('f2-inp');
+  if(!inp)return;
+  const val=inp.value.trim().toLowerCase();
+  inp.disabled=true;
+  if(val===correct.toLowerCase()){f2State.c++;document.getElementById('f2-fb').innerHTML=`<div class="fb ok">✅ Chính xác! Đáp án: <strong>${correct}</strong></div>`;addScore(3);}
+  else{f2State.w++;document.getElementById('f2-fb').innerHTML=`<div class="fb fail">❌ Sai! Đáp án đúng: <strong>${correct}</strong></div>`;}
+  document.getElementById('f2-c').textContent='✓ '+f2State.c;
+  document.getElementById('f2-w').textContent='✗ '+f2State.w;
+  document.getElementById('f2-t').textContent='Tổng: '+(f2State.c+f2State.w);
+  document.getElementById('f2-next').style.display='inline-block';
+}
+
+// ========== EX3: MATCH ==========
+function initMatch(){
+  const pairs=sh(MATCH_DATA).slice(0,8);
+  matchSt={sel:null,matched:new Set(),words:sh(pairs.map(p=>p.en)),meanings:sh(pairs.map(p=>({id:p.en,m:p.vn}))),total:pairs.length};
+  renderMatch3();
+}
+function renderMatch3(){
+  const ms=matchSt;
+  const wCol=ms.words.map(w=>{const d=ms.matched.has('w_'+w);return `<button class="m-btn${d?' matched':''}" id="mw_${w}" onclick="selM('word','${esc(w)}')" ${d?'disabled':''}>${w}</button>`;}).join('');
+  const mCol=ms.meanings.map(m=>{const d=ms.matched.has('m_'+m.id);return `<button class="m-btn${d?' matched':''}" id="mm_${m.id}" onclick="selM('meaning','${esc(m.id)}')" ${d?'disabled':''}>${m.m}</button>`;}).join('');
+  document.getElementById('ex3-wrap').innerHTML=`
+    <p style="font-size:13px;color:var(--mu);margin-bottom:12px">Nhấn từ tiếng Anh → nhấn nghĩa tương ứng để ghép. ${ms.total} cặp.</p>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px">
+      <div style="display:flex;flex-direction:column;gap:6px">${wCol}</div>
+      <div style="display:flex;flex-direction:column;gap:6px">${mCol}</div>
+    </div>
+    <div id="match3-msg"></div>
+    <button class="btn btn-o" style="margin-top:10px" onclick="initMatch()">🔀 Trộn lại</button>`;
+}
+function selM(type,id){
+  const ms=matchSt;
+  const btnId=type==='word'?'mw_'+id:'mm_'+id;
+  const btn=document.getElementById(btnId);
+  if(!btn||btn.disabled)return;
+  if(!ms.sel){document.querySelectorAll('.m-btn.sel').forEach(b=>b.classList.remove('sel'));btn.classList.add('sel');ms.sel={type,id,btn};return;}
+  if(ms.sel.btn===btn){btn.classList.remove('sel');ms.sel=null;return;}
+  if(ms.sel.type===type){ms.sel.btn.classList.remove('sel');btn.classList.add('sel');ms.sel={type,id,btn};return;}
+  const wId=type==='word'?id:ms.sel.id;
+  const mId=type==='meaning'?id:ms.sel.id;
+  const wBtn=type==='word'?btn:ms.sel.btn;
+  const mBtn=type==='meaning'?btn:ms.sel.btn;
+  if(wId===mId){
+    [wBtn,mBtn].forEach(b=>{b.classList.remove('sel');b.classList.add('matched');b.disabled=true;});
+    ms.matched.add('w_'+wId);ms.matched.add('m_'+wId);addScore(2);
+    if(ms.matched.size===ms.total*2){setTimeout(()=>{document.getElementById('match3-msg').innerHTML=`<div class="fb ok">🎉 Xuất sắc! Ghép đúng tất cả ${ms.total} cặp! <button class="btn" style="margin-left:10px" onclick="initMatch()">Chơi lại</button></div>`;},200);}
+  } else {
+    [wBtn,mBtn].forEach(b=>{b.classList.add('err');setTimeout(()=>b.classList.remove('err','sel'),600);});
+  }
+  ms.sel=null;
+}
+
+// ========== EX4: SORT ==========
+const CAT_INFO={C:{label:"Đếm được",color:"c",bg:"var(--gl)",bc:"var(--g)"},U:{label:"Không đếm được",color:"u",bg:"var(--rl)",bc:"var(--r)"},A:{label:"Trừu tượng",color:"a",bg:"var(--al)",bc:"var(--a)"},P:{label:"Danh từ riêng",color:"p",bg:"var(--pl)",bc:"var(--p)"}};
+function initSort(){
+  sortSt={choices:{},done:false,items:sh(SORT_DATA)};
+  renderSort();
+}
+function renderSort(){
+  const s=sortSt;
+  const catKeys=['C','U','A','P'];
+  const wordList=s.items.map(item=>{
+    const chosen=s.choices[item.w];
+    let cls='sort-item';
+    if(chosen)cls+=' selected-'+CAT_INFO[chosen].color;
+    else if(s.done)cls+=' cat-'+CAT_INFO[item.cat].color;
+    return `<div class="${cls}">
+      <span style="font-weight:600;min-width:100px">${item.w} <span style="font-size:12px;color:var(--mu)">(${item.vn})</span></span>
+      <div style="display:flex;gap:5px;flex-wrap:wrap">
+        ${catKeys.map(c=>`<button class="cat-btn${chosen===c?' chosen':''}" style="${chosen===c?'background:'+CAT_INFO[c].bg+';border-color:'+CAT_INFO[c].bc+';color:var(--tx)':''}" onclick="sortChoose('${esc(item.w)}','${c}')">${CAT_INFO[c].label}</button>`).join('')}
+      </div>
+    </div>`;
+  }).join('');
+  const allDone=s.items.every(item=>s.choices[item.w]);
+  document.getElementById('ex4-wrap').innerHTML=`
+    <p style="font-size:13px;color:var(--mu);margin-bottom:12px">Chọn loại danh từ cho mỗi từ. ${s.items.length} từ.</p>
+    <div>${wordList}</div>
+    ${allDone&&!s.done?`<button class="btn btn-g" style="margin-top:12px;background:var(--g)" onclick="checkSort()">✅ Kiểm tra đáp án</button>`:''}
+    <div id="sort-result"></div>
+    ${s.done?`<button class="btn" style="margin-top:10px" onclick="initSort()">Làm lại</button>`:''}`;
+}
+function sortChoose(word,cat){
+  if(sortSt.done)return;
+  sortSt.choices[word]=cat;
+  renderSort();
+}
+function checkSort(){
+  sortSt.done=true;
+  let c=0,w=0;
+  sortSt.items.forEach(item=>{
+    if(sortSt.choices[item.w]===item.cat)c++;else w++;
+  });
+  addScore(c*3);
+  document.getElementById('sort-result').innerHTML=`<div class="fb ok" style="margin-top:12px">Kết quả: ✓ ${c} đúng / ✗ ${w} sai — +${c*3} điểm<br>
+  <span style="font-size:12px">Màu xanh lá = đúng, màu đỏ = sai</span></div>`;
+  renderSort();
+}
+
+// ========== EX5: PLURAL ==========
+function renderEx5(){
+  const s=f5State;
+  if(s.idx>=s.list.length){document.getElementById('ex5-wrap').innerHTML=`<div class="fb ok" style="padding:14px">🎉 Xong! Đúng ${s.c}/${s.list.length}. <button class="btn" style="margin-top:10px" onclick="restartEx('f5')">Làm lại</button></div>`;return;}
+  const q=s.list[s.idx];
+  document.getElementById('ex5-wrap').innerHTML=`
+    <div class="progbar"><div class="progfill" style="width:${Math.round(s.idx/s.list.length*100)}%"></div></div>
+    <div style="font-size:12px;color:var(--mu);margin-bottom:10px">Câu ${s.idx+1}/${s.list.length}</div>
+    <div class="quiz-q">
+      <div class="q-txt">Viết dạng số nhiều của: <strong style="font-size:18px;color:var(--pd)">"${q.q}"</strong><br><span style="font-size:12px;color:var(--mu)">(${q.vn})</span></div>
+      <input class="fill-inp" id="f5-inp" type="text" placeholder="Nhập số nhiều..." autocomplete="off">
+      <div class="fill-acts">
+        <button class="btn" onclick="checkF5('${esc(q.a)}')">Kiểm tra</button>
+        <button class="btn btn-o" onclick="hintF('f5-inp','${esc(q.a)}')">💡 Gợi ý</button>
+      </div>
+      <div id="f5-fb"></div>
+      <button class="btn" id="f5-next" style="display:none;margin-top:10px" onclick="nextEx('f5')">Câu tiếp →</button>
+    </div>`;
+  setupFill('f5-inp',q.a,'checkF5');
+}
+function checkF5(correct){
+  if(f5State.ans)return;
+  f5State.ans=true;
+  const inp=document.getElementById('f5-inp');if(!inp)return;
+  const val=inp.value.trim().toLowerCase();inp.disabled=true;
+  if(val===correct.toLowerCase()){f5State.c++;document.getElementById('f5-fb').innerHTML=`<div class="fb ok">✅ Đúng! <strong>${correct}</strong></div>`;addScore(3);}
+  else{f5State.w++;document.getElementById('f5-fb').innerHTML=`<div class="fb fail">❌ Sai! Đáp án: <strong>${correct}</strong></div>`;}
+  document.getElementById('f5-c').textContent='✓ '+f5State.c;document.getElementById('f5-w').textContent='✗ '+f5State.w;document.getElementById('f5-t').textContent='Tổng: '+(f5State.c+f5State.w);
+  document.getElementById('f5-next').style.display='inline-block';
+}
+
+// ========== EX6: ARTICLES ==========
+function renderEx6(){
+  const s=f6State;
+  if(s.idx>=s.list.length){document.getElementById('ex6-wrap').innerHTML=`<div class="fb ok" style="padding:14px">🎉 Xong! Đúng ${s.c}/${s.list.length}. <button class="btn" style="margin-top:10px" onclick="restartEx('f6')">Làm lại</button></div>`;return;}
+  const q=s.list[s.idx];
+  const displayed=q.sentence.replace('___',`<span class="blank">___</span>`);
+  document.getElementById('ex6-wrap').innerHTML=`
+    <div class="progbar"><div class="progfill" style="width:${Math.round(s.idx/s.list.length*100)}%"></div></div>
+    <div style="font-size:12px;color:var(--mu);margin-bottom:10px">Câu ${s.idx+1}/${s.list.length}</div>
+    <div class="quiz-q">
+      <div class="q-txt" style="font-size:16px">${displayed}</div>
+      <div class="opts" style="grid-template-columns:repeat(4,1fr)">${q.opts.map(o=>`<button class="opt" onclick="ansArt(this,'${esc(o)}','${esc(q.blank)}')">${o}</button>`).join('')}</div>
+      <div id="f6-fb"></div>
+      <button class="btn" id="f6-next" style="display:none;margin-top:10px" onclick="nextEx('f6')">Câu tiếp →</button>
+    </div>`;
+}
+function ansArt(btn,chosen,correct){
+  if(f6State.ans)return;
+  f6State.ans=true;
+  document.querySelectorAll('#ex6-wrap .opt').forEach(b=>b.disabled=true);
+  if(chosen.toLowerCase()===correct.toLowerCase()){f6State.c++;btn.classList.add('correct');document.getElementById('f6-fb').innerHTML=`<div class="fb ok">✅ Chính xác!</div>`;addScore(4);}
+  else{f6State.w++;btn.classList.add('wrong');document.querySelectorAll('#ex6-wrap .opt').forEach(b=>{if(b.textContent.toLowerCase()===correct.toLowerCase())b.classList.add('correct');});document.getElementById('f6-fb').innerHTML=`<div class="fb fail">❌ Đáp án đúng: <strong>${correct}</strong></div>`;}
+  document.getElementById('f6-c').textContent='✓ '+f6State.c;document.getElementById('f6-w').textContent='✗ '+f6State.w;document.getElementById('f6-t').textContent='Tổng: '+(f6State.c+f6State.w);
+  document.getElementById('f6-next').style.display='inline-block';
+}
+
+// ========== EX7: ERROR ==========
+function renderEx7(){
+  const s=f7State;
+  if(s.idx>=s.list.length){document.getElementById('ex7-wrap').innerHTML=`<div class="fb ok" style="padding:14px">🎉 Xong! Đúng ${s.c}/${s.list.length}. <button class="btn" style="margin-top:10px" onclick="restartEx('f7')">Làm lại</button></div>`;return;}
+  const q=s.list[s.idx];
+  const highlighted=q.sentence.replace(q.wrong,`<strong style="color:var(--r);text-decoration:underline">${q.wrong}</strong>`);
+  document.getElementById('ex7-wrap').innerHTML=`
+    <div class="progbar"><div class="progfill" style="width:${Math.round(s.idx/s.list.length*100)}%"></div></div>
+    <div style="font-size:12px;color:var(--mu);margin-bottom:10px">Câu ${s.idx+1}/${s.list.length}</div>
+    <div class="quiz-q">
+      <div class="q-txt">Phần gạch chân bị sai. Sửa lại đúng:</div>
+      <div style="background:var(--rl);border-radius:8px;padding:12px 14px;font-size:15px;margin-bottom:12px">${highlighted}</div>
+      <input class="fill-inp" id="f7-inp" type="text" placeholder="Nhập phần đúng..." autocomplete="off">
+      <div class="fill-acts">
+        <button class="btn" onclick="checkErr('${esc(q.correct)}','${esc(q.explain)}')">Kiểm tra</button>
+        <button class="btn btn-o" onclick="hintF('f7-inp','${esc(q.correct)}')">💡 Gợi ý</button>
+      </div>
+      <div id="f7-fb"></div>
+      <button class="btn" id="f7-next" style="display:none;margin-top:10px" onclick="nextEx('f7')">Câu tiếp →</button>
+    </div>`;
+  setupFill('f7-inp',q.correct,'checkErrEnter');
+  window._errCorrect=q.correct;window._errExplain=q.explain;
+}
+function checkErr(correct,explain){
+  if(f7State.ans)return;f7State.ans=true;
+  const inp=document.getElementById('f7-inp');if(!inp)return;
+  const val=inp.value.trim().toLowerCase();inp.disabled=true;
+  if(val===correct.toLowerCase()){f7State.c++;document.getElementById('f7-fb').innerHTML=`<div class="fb ok">✅ Đúng! Phần sửa: <strong>${correct}</strong><br><span style="font-size:13px">💡 ${explain}</span></div>`;addScore(5);}
+  else{f7State.w++;document.getElementById('f7-fb').innerHTML=`<div class="fb fail">❌ Sai! Đáp án đúng: <strong>${correct}</strong><br><span style="font-size:13px">💡 ${explain}</span></div>`;}
+  document.getElementById('f7-c').textContent='✓ '+f7State.c;document.getElementById('f7-w').textContent='✗ '+f7State.w;
+  document.getElementById('f7-next').style.display='inline-block';
+}
+function checkErrEnter(){checkErr(window._errCorrect,window._errExplain);}
+
+// ========== EX8: SENTENCE ==========
+function renderEx8(){
+  const s=f8State;
+  if(s.idx>=s.list.length){document.getElementById('ex8-wrap').innerHTML=`<div class="fb ok" style="padding:14px">🎉 Xong! Đúng ${s.c}/${s.list.length}. <button class="btn" style="margin-top:10px" onclick="restartEx('f8')">Làm lại</button></div>`;return;}
+  const q=s.list[s.idx];
+  const disp=q.sentence.replace(/_+/g,`<span class="blank">___</span>`);
+  const opts=sh(q.words);
+  document.getElementById('ex8-wrap').innerHTML=`
+    <div class="progbar"><div class="progfill" style="width:${Math.round(s.idx/s.list.length*100)}%"></div></div>
+    <div style="font-size:12px;color:var(--mu);margin-bottom:10px">Câu ${s.idx+1}/${s.list.length}</div>
+    <div class="quiz-q">
+      <div class="q-txt" style="font-size:16px">${disp}</div>
+      <div style="font-size:13px;color:var(--mu);margin-bottom:10px">🇻🇳 ${q.vn}</div>
+      <div class="opts">${opts.map(o=>`<button class="opt" onclick="ansS8(this,'${esc(o)}',${JSON.stringify(q.ans).replace(/"/g,"&quot;")})">${o}</button>`).join('')}</div>
+      <div id="f8-fb"></div>
+      <button class="btn" id="f8-next" style="display:none;margin-top:10px" onclick="nextEx('f8')">Câu tiếp →</button>
+    </div>`;
+}
+function ansS8(btn,chosen,ansArr){
+  if(f8State.ans)return;f8State.ans=true;
+  document.querySelectorAll('#ex8-wrap .opt').forEach(b=>b.disabled=true);
+  const isOk=ansArr.includes(chosen);
+  if(isOk){f8State.c++;btn.classList.add('correct');document.getElementById('f8-fb').innerHTML=`<div class="fb ok">✅ Chính xác!</div>`;addScore(4);}
+  else{f8State.w++;btn.classList.add('wrong');document.querySelectorAll('#ex8-wrap .opt').forEach(b=>{if(ansArr.includes(b.textContent.trim()))b.classList.add('correct');});document.getElementById('f8-fb').innerHTML=`<div class="fb fail">❌ Sai! Đáp án: <strong>${ansArr.join(' / ')}</strong></div>`;}
+  document.getElementById('f8-c').textContent='✓ '+f8State.c;document.getElementById('f8-w').textContent='✗ '+f8State.w;document.getElementById('f8-t').textContent='Tổng: '+(f8State.c+f8State.w);
+  document.getElementById('f8-next').style.display='inline-block';
+}
+
+// ========== HELPERS ==========
+function setupFill(id,correct,fnName){
+  const inp=document.getElementById(id);
+  if(inp){inp.focus();inp.onkeydown=e=>{if(e.key==='Enter')window[fnName](correct);};}
+}
+function hintF(id,correct){const inp=document.getElementById(id);if(inp)inp.value=correct[0]+'_'.repeat(correct.length-1);}
+function nextEx(type){
+  const map={q:qState,f2:f2State,f5:f5State,f6:f6State,f7:f7State,f8:f8State};
+  const renders={q:renderEx1,f2:renderEx2,f5:renderEx5,f6:renderEx6,f7:renderEx7,f8:renderEx8};
+  map[type].idx++;map[type].ans=false;renders[type]();
+}
+function restartEx(type){
+  const map={q:qState,f2:f2State,f5:f5State,f6:f6State,f7:f7State,f8:f8State};
+  const lists={q:QUIZ_DATA,f2:FILL_DATA,f5:PLURAL_DATA,f6:ARTICLE_DATA,f7:ERROR_DATA,f8:SENTENCE_DATA};
+  const renders={q:renderEx1,f2:renderEx2,f5:renderEx5,f6:renderEx6,f7:renderEx7,f8:renderEx8};
+  const s=map[type];s.idx=0;s.c=0;s.w=0;s.ans=false;s.list=sh(lists[type]);
+  renders[type]();
+}
+
+// expose globals
+window.tTab=tTab;window.gotoSec=gotoSec;window.ansQ=ansQ;window.nextEx=nextEx;window.restartEx=restartEx;
+window.checkFill2=checkFill2;window.checkF5=checkF5;window.ansArt=ansArt;window.checkErr=checkErr;window.checkErrEnter=checkErrEnter;window.ansS8=ansS8;
+window.selM=selM;window.initMatch=initMatch;window.sortChoose=sortChoose;window.checkSort=checkSort;window.initSort=initSort;
+window.hintF=hintF;
+</script>
+</body>
+</html>
